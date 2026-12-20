@@ -1,11 +1,11 @@
 {
- "версия": "2026-12-19 20:14",
+ "версия": "2026-12-20 10:02",
  "код": {
-  "файл": "code-2026-12-19-2014.zip",
-  "url": "https://github.com/marakaybo/kc-updates/releases/download/files/code-2026-12-19-2014.zip",
-  "sha256": "9dae6848921ad6ffc3e534cd844161a7eb55ca19ec14a12aa26b95867bc8f432",
-  "размер": 1125261,
-  "отпечаток": "1f86f2cd5ed959d8"
+  "файл": "code-2026-12-20-1002.zip",
+  "url": "https://github.com/marakaybo/kc-updates/releases/download/files/code-2026-12-20-1002.zip",
+  "sha256": "31133e90a878e48f99ac67dd7bccd202d7bac0abfb38391856b0030cb4d65094",
+  "размер": 1126138,
+  "отпечаток": "692b3ae3a5a61644"
  },
  "exe": {
   "файл": "app-75cb02b69ad14c74.zip",
@@ -15,6 +15,6 @@
   "сборка": "75cb02b69ad14c74"
  },
  "прежние": [
-  "code-2026-12-19-1819.zip"
+  "code-2026-12-19-2014.zip"
  ]
 }
